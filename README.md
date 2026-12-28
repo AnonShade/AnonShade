@@ -59,3 +59,4 @@ A Python-based authentication system focused on implementing security controls a
 ## 📫 Connect
 
 - GitHub: [AnonShade](https://github.com/AnonShade)
+- LinkedIn: [Mohammad Abu Wardeh](https://www.linkedin.com/in/mohammadabuwardeh2004/)
