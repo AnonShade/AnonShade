@@ -14,24 +14,25 @@ I'm focused on practical cybersecurity, with a primary interest in Web Applicati
 
 ## 🛠️ Technical Skills
 
-**Programming & Databases**
-- Python
-- SQL
+### Programming & Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,sqlite" />
+</p>
 
-**Web Security**
-- HTTP & HTTPS
-- Authentication & Authorization
-- Burp Suite
+### Web Security & Testing
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=burpsuite,postman" />
+</p>
 
-**Networking**
-- TCP/IP
-- DNS
-- Nmap
+### Operating Systems
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,windows" />
+</p>
 
-**Operating Systems & Tools**
-- Linux
-- Windows
-- Git & GitHub
+### Tools & Version Control
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ## 🚀 Featured Project
 
