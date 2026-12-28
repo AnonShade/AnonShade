@@ -58,4 +58,4 @@ A Python-based authentication system focused on implementing security controls a
 
 ## 📫 Connect
 
-- GitHub: [mohammadabuwardeholit-gif](https://github.com/mohammadabuwardeholit-gif)
+- GitHub: [AnonShade](https://github.com/AnonShade)
