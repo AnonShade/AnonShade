@@ -21,7 +21,9 @@ I'm focused on practical cybersecurity, with a primary interest in Web Applicati
 
 ### Web Security & Testing
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=burpsuite,postman" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTTP-00599C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Web%20Security-2F6F9F?style=for-the-badge" />
 </p>
 
 ### Operating Systems
